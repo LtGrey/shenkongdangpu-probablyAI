@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7cfa4e0931a75945b7a87367fe78d68, type: 3}
+  m_Name: L1_DreamDust
+  m_EditorClassIdentifier: 
+  levelName: 第一章 梦尘
+  containers:
+  - containerId: cargo
+    items:
+    - itemId: chemistry_guide
+      count: 1
+      contents: []
+    - itemId: blender
+      count: 1
+      contents: []
+    - itemId: heating_plate
+      count: 1
+      contents: []
+    - itemId: evaporator
+      count: 1
+      contents: []
+    - itemId: chem_finisher
+      count: 1
+      contents: []
+    - itemId: energy_cell
+      count: 1
+      contents: []
+    - itemId: energy_cell
+      count: 1
+      contents: []
+    - itemId: energy_cell
+      count: 1
+      contents: []
+    - itemId: dream_cap
+      count: 1
+      contents: []
+    - itemId: dream_cap
+      count: 1
+      contents: []
+    - itemId: dream_cap
+      count: 1
+      contents: []
+    - itemId: dream_cap
+      count: 1
+      contents: []
+    - itemId: alcohol_bottle
+      count: 1
+      contents: []
+    - itemId: acid_bottle
+      count: 1
+      contents: []
+    - itemId: base_bottle
+      count: 1
+      contents: []
+    - itemId: 100ml_cylinder
+      count: 1
+      contents: []
+    - itemId: 100ml_cylinder
+      count: 1
+      contents: []
+    - itemId: 50ml_cylinder
+      count: 1
+      contents: []
+    - itemId: 50ml_cylinder
+      count: 1
+      contents: []
+    - itemId: filter_bottle
+      count: 1
+      contents: []
+    - itemId: kotton_fabric
+      count: 2
+      contents: []
+    - itemId: bottled_water
+      count: 1
+      contents: []
+    - itemId: analyzer
+      count: 1
+      contents: []
+    - itemId: 1ml_dropper
+      count: 1
+      contents: []
+    - itemId: 5ml_dropper
+      count: 1
+      contents: []

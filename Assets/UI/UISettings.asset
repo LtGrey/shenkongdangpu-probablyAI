@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 414062f9d9180b24eb66136c31c0fe4c, type: 3}
+  m_Name: UISettings
+  m_EditorClassIdentifier: 
+  renderMode: 0
+  sortingLayerName: Default
+  orderInLayer: 10000
+  screenMatchMode: 1
+  referenceResolution: {x: 1080, y: 1920}
+  referencePixelsPerUnit: 100
+  matchWidthOrHeight: 0
+  backgroundBlockerColor: {r: 0, g: 0, b: 0, a: 0.75}
+  layers:
+  - Name: Screens
+    LayerId: 0
+    LayerType: 0
+    UseSafeArea: 1
+    Screens: []
+  - Name: Popups
+    LayerId: 1
+    LayerType: 1
+    UseSafeArea: 1
+    Screens: []
+  - Name: Toast
+    LayerId: 2
+    LayerType: 0
+    UseSafeArea: 1
+    Screens: []

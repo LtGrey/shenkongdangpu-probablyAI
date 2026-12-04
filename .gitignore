@@ -1,0 +1,52 @@
+# ── Unity 生成目录 ──
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ── IDE / 工程文件（由 Unity 重新生成）──
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+
+# ── 构建产物 ──
+*.apk
+*.aab
+*.unitypackage
+*.app
+/[Ee]xported[Oo]bj/
+crashlytics-build.properties
+sysinfo.txt
+
+# ── 系统垃圾 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── 本地备份 / 恢复区 ──
+/_backup_*/
+/Assets/_Recovery/
+/.workbuddy/
+
+# ── Feel 第三方包 + 引用它的代码（本地保留，不上传）
+Assets/Feel/
+Assets/Feel.meta
+Assets/PSInventory/Scripts/LiquidFeedbackHooks.cs
+Assets/PSInventory/Scripts/LiquidFeedbackHooks.cs.meta

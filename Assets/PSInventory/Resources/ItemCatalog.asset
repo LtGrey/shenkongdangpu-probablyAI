@@ -1,0 +1,1920 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9315bf32500dd36488cf858d481d03ac, type: 3}
+  m_Name: ItemCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::PSInventory.Core.ItemCatalogAsset
+  items:
+  - id: 1ml_dropper
+    displayName: "1ml \u6EF4\u7BA1"
+    description: "\u5BB9\u91CF 1ml\uFF0C\u5E26\u523B\u5EA6\uFF0C\u6EF4\u7BA1\u53E3\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "1ml\u6EF4\u7BA1_g4_0_16x32"
+    sprite: {fileID: 21300000, guid: 683c0e221b3f090a1b592d2950ece3bc, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4293976776
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 120
+    isEquipment: 0
+    typeTags: []
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928771
+    initialContents: []
+  - id: 5ml_dropper
+    displayName: "5ml \u6EF4\u7BA1"
+    description: "\u5BB9\u91CF 5ml\uFF0C\u5E26\u523B\u5EA6\uFF0C\u6EF4\u7BA1\u53E3\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "5ml\u6EF4\u7BA1_g3_0_16x32"
+    sprite: {fileID: 21300000, guid: 29f4936d77803c432cea936097d82dfb, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4293976776
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags: []
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928772
+    initialContents: []
+  - id: 25ml_cylinder
+    displayName: "25ml \u91CF\u7B52"
+    description: "\u5BB9\u91CF 25ml\uFF0C\u5E26\u523B\u5EA6\uFF0C\u900F\u660E\u7B52\u8EAB\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "25ml\u91CF\u7B52_g2_0_16x32"
+    sprite: {fileID: 21300000, guid: 62556da11c60a3d9cfda465dc564bb58, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4293449401
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 7
+    isEquipment: 0
+    typeTags: []
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928773
+    initialContents: []
+  - id: 50ml_cylinder
+    displayName: "50ml \u91CF\u7B52"
+    description: "\u5BB9\u91CF 50ml\uFF0C\u5E26\u523B\u5EA6\uFF0C\u900F\u660E\u7B52\u8EAB\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "50ml\u91CF\u7B52_g0_0_16x32"
+    sprite: {fileID: 21300000, guid: 8af811e2ac7d5edc358f9b24ef9d21a2, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4293449401
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags: []
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928774
+    initialContents: []
+  - id: 100ml_cylinder
+    displayName: "100ml \u91CF\u7B52"
+    description: "\u5BB9\u91CF 100ml\uFF0C\u5E26\u523B\u5EA6\uFF0C\u900F\u660E\u7B52\u8EAB\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "100ml\u91CF\u7B52_g1_0_16x32"
+    sprite: {fileID: 21300000, guid: 523fe5cda481cedddee82f01b21215b4, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4293185714
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 15
+    isEquipment: 0
+    typeTags: []
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928775
+    initialContents: []
+  - id: bottled_water
+    displayName: "\u74F6\u88C5\u6C34 750ml"
+    description: "\u5BB9\u91CF 750ml\uFF0C\u900F\u660E\u74F6\u8EAB\uFF0C\u65E0\u523B\u5EA6\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: 750ml_g22_0_16x48
+    sprite: {fileID: 21300000, guid: e80155711d28887d6e2fcbb10a522391, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4292988310
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 5
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928776
+    initialContents: []
+  - id: large_bottled_water
+    displayName: "\u5927\u74F6\u88C5\u6C34 2L"
+    description: "\u5BB9\u91CF 2L\uFF0C\u900F\u660E\u74F6\u8EAB\uFF0C\u65E0\u523B\u5EA6\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: 2l_g23_0_32x48
+    sprite: {fileID: 21300000, guid: 3542206088e0b1b8dbbfb85cde91d2f8, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4292790417
+    shapeRows:
+    - 11
+    - 11
+    - 11
+    unitBaseValue: 9
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928777
+    initialContents: []
+  - id: filter_bottle
+    displayName: "\u8FC7\u6EE4\u74F6"
+    description: "\u5BB9\u91CF 2L \u7684\u62BD\u6EE4\u74F6\uFF0C\u74F6\u53E3\u80FD\u5361\u4E00\u5757\u6EE4\u6750\u3002\u5012\u8FDB\u53BB\u7684\u6DB2\u4F53\u4F1A\u5148\u8FC7\u4E00\u904D\u6EE4\u5E03\uFF1A\u5927\u9897\u7C92\u7559\u5728\u5E03\u4E0A\uFF0C\u6EB6\u6DB2\u8FDB\u74F6\u91CC\u3002\u7528\u4E45\u4E86\u5E03\u4F1A\u5835\uFF0C\u5F97\u6362\u65B0\u7684\u3002"
+    flavorText: "\u74F6\u80A9\u6709\u4E00\u5708\u78E8\u767D\u7684\u65CB\u53E3\uFF0C\u770B\u5F97\u51FA\u88AB\u62E7\u5F00\u8FC7\u5F88\u591A\u6B21\u3002"
+    longDescription: 
+    spriteName: "\u8FC7\u6EE4\u5BB9\u56682L_g35_0_32x48"
+    sprite: {fileID: 21300000, guid: 1d7d7fbd66bb4b22d30dfdbe41eeb68d, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4290428586
+    shapeRows:
+    - 11
+    - 11
+    - 11
+    unitBaseValue: 25
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928778
+    initialContents: []
+  - id: acid_bottle
+    displayName: "\u9178\u5242\u74F6"
+    description: "250ml \u9178\u6DB2\u3002\u8150\u8680\u6027\uFF0C\u522B\u7528\u624B\u63A5\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u9178_g17_0_16x32"
+    sprite: {fileID: 21300000, guid: 44c4067532be44cdc1cd974a14195cf9, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4283674746
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 3
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928779
+    initialContents:
+    - id: acid
+      microLiters: 250000
+  - id: base_bottle
+    displayName: "\u78B1\u5242\u74F6"
+    description: "250ml \u78B1\u6DB2\u3002\u548C\u9178\u4E2D\u548C\u4F1A\u653E\u70ED\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u78B1_g18_0_16x32"
+    sprite: {fileID: 21300000, guid: 5b31f19c71d3e3a95bd762d56f953b2a, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4289047143
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 3
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928780
+    initialContents:
+    - id: base
+      microLiters: 250000
+  - id: alcohol_bottle
+    displayName: "\u9152\u7CBE\u6EB6\u6DB2"
+    description: "250ml\uFF0C\u4E03\u6210\u9152\u7CBE\u3002\u63D0\u53D6\u53CD\u5E94\u7684\u6EB6\u5242\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u9152\u7CBE\u6EB6\u6DB2_g19_0_16x32"
+    sprite: {fileID: 21300000, guid: 16a3be018375ac47490567d3b24cb78d, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4293847266
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 3
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928781
+    initialContents:
+    - id: alcohol
+      microLiters: 175000
+    - id: water
+      microLiters: 75000
+  - id: lipobond_bottle
+    displayName: "\u8102\u7ED3\u5242\u74F6"
+    description: "150ml \u8102\u7ED3\u5242\u3002\u628A\u8102\u80AA\u4ECE\u6DB2\u4F53\u91CC\u62FD\u51FA\u6765\uFF0C\u6C89\u6210\u4E0D\u6EB6\u6742\u8D28\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u743C\u8102_g20_1_16x16"
+    sprite: {fileID: 21300000, guid: 78ca40a9db27ee3814ebb5d29323dd39, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4283791308
+    shapeRows:
+    - 1
+    unitBaseValue: 1
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928782
+    initialContents:
+    - id: lipobond_agent
+      microLiters: 150000
+  - id: reducing_agent_bottle
+    displayName: "\u8FD8\u539F\u5242\u74F6"
+    description: "250ml \u8FD8\u539F\u5242\u3002\u5411\u53E6\u4E00\u79CD\u7269\u8D28\u63D0\u4F9B\u7535\u5B50\uFF0C\u6539\u53D8\u5B83\u7684\u5316\u5B66\u72B6\u6001\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u8FD8\u539F\u5242\u74F6_g27_0_16x32"
+    sprite: {fileID: 21300000, guid: e7d37e43fa6f4908825f105b67c96da0, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4283339990
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 3
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928783
+    initialContents:
+    - id: reducing_agent
+      microLiters: 250000
+  - id: fanta_precursor_bottle
+    displayName: "\u82AC\u592A\u524D\u4F53\u74F6"
+    description: "250ml\uFF0C\u7532\u57FA\u9187\u4E0E\u7A33\u5B9A\u5242\u5404 125ml\u3002\u7A33\u5B9A\u5242\u6321\u4F4F\u53CD\u5E94\uFF0C\u5F97\u5148\u5F04\u6389\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u82AC\u592A\u524D\u4F53\u74F6_g27_1_16x32"
+    sprite: {fileID: 21300000, guid: 24265d5d387c463d8943e7c03964b9f6, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4289359510
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 3
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    - CONTRABAND
+    manufacturer: 
+    chemicalRole: 2
+    traits:
+    - rid: 5122981609993928784
+    initialContents:
+    - id: methylol
+      microLiters: 125000
+    - id: stabilizing_agent
+      microLiters: 125000
+  - id: dream_cap
+    displayName: "\u68A6\u5E3D\u8611\u83C7"
+    description: "\u542B\u81F4\u5E7B\u6210\u5206\u7684\u83CC\u7C7B\u3002\u7814\u78E8\u540E\u5F97\u5230\u68A6\u5E3D\u83C7\u7CCA\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u8611\u83C7_g21_0_16x32"
+    sprite: {fileID: 21300000, guid: 4d9221fa0cd94fb0b92ba61f1b9bd738, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4282932422
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 23
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    manufacturer: 
+    chemicalRole: 1
+    traits:
+    - rid: 5122981609993928785
+    initialContents: []
+  - id: coffee_bean
+    displayName: "\u5496\u5561\u8C46"
+    description: "\u4E00\u628A\u70D8\u7119\u8FC7\u7684\u5496\u5561\u8C46\u3002\u7814\u78E8\u540E\u6210\u7CCA\uFF0C\u662F\u63D0\u53D6\u5496\u5561\u56E0\u7684\u8D77\u70B9\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u5496\u5561\u8C46_g34_6_16x16"
+    sprite: {fileID: 21300000, guid: eae4d33b41ef4addb23b839a50f72f27, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4281617006
+    shapeRows:
+    - 1
+    unitBaseValue: 28
+    isEquipment: 0
+    typeTags:
+    - SEED
+    - HOUSEHOLD_GOOD
+    manufacturer: 
+    chemicalRole: 1
+    traits:
+    - rid: 5122981609993928786
+    initialContents: []
+  - id: nutrifruit
+    displayName: "\u8425\u517B\u679C"
+    description: "\u6C34\u57F9\u6536\u83B7\u7269\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u8425\u517B\u679C_g34_1_16x32"
+    sprite: {fileID: 21300000, guid: 615adf8beb42499cb6389759011f7295, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4283746454
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 12
+    isEquipment: 0
+    typeTags:
+    - PRODUCE
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: kotton_fiber
+    displayName: "\u79D1\u987F\u7EA4\u7EF4"
+    description: "\u6C34\u57F9\u6536\u83B7\u7269\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u79D1\u987F\u7EA4\u7EF4_g34_2_16x32"
+    sprite: {fileID: 21300000, guid: 0b910c7ba17b411f9b5ee3b3d6a902da, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4292799214
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 14
+    isEquipment: 0
+    typeTags:
+    - PRODUCE
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: fillerweed
+    displayName: "\u586B\u5145\u8349"
+    description: "\u6C34\u57F9\u6536\u83B7\u7269\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u586B\u5145\u8349_g34_3_16x32"
+    sprite: {fileID: 21300000, guid: 169afd0341554d18a101fe42b62924bc, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4287539308
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 3
+    isEquipment: 0
+    typeTags:
+    - PRODUCE
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: hydroreed
+    displayName: "\u6C34\u82C7"
+    description: "\u6C34\u57F9\u6536\u83B7\u7269\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6C34\u82C7_g34_4_16x48"
+    sprite: {fileID: 21300000, guid: 3eda05e286204ddbb2cf2d47f41b4cb4, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4290289244
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 18
+    isEquipment: 0
+    typeTags:
+    - PRODUCE
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: bloomberry
+    displayName: "\u84DD\u8393\u82B1"
+    description: "\u6C34\u57F9\u6536\u83B7\u7269\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u84DD\u8393\u82B1_g34_5_16x32"
+    sprite: {fileID: 21300000, guid: e2ed5943806848bcba401a21136a5a2c, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4286865608
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 16
+    isEquipment: 0
+    typeTags:
+    - PRODUCE
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: kotton_fabric
+    displayName: "\u97E7\u68C9\u7EC7\u7269"
+    description: "\u4E00\u5757\u7C97\u7EC7\u7684\u68C9\u5E03\uFF0C\u4E5F\u53EB\u8FC7\u6EE4\u5E03\u3002\u57AB\u5728\u6EE4\u53E3\u4E0A\u80FD\u62E6\u4E0B\u5927\u5757\u6E23\u6ED3\uFF0C\u62E6\u4E0D\u4F4F\u6EB6\u5728\u6C34\u91CC\u7684\u4E1C\u897F\u3002"
+    flavorText: "\u8FB9\u89D2\u8D77\u4E86\u6BDB\u3002\u6D17\u8FC7\u592A\u591A\u6B21\uFF0C\u5B54\u6BD4\u521A\u7EC7\u51FA\u6765\u65F6\u7C97\u4E86\u4E00\u500D\u3002"
+    longDescription: 
+    spriteName: "\u8FC7\u6EE4\u5E03_g30_1_48x16"
+    sprite: {fileID: 21300000, guid: 722ca766b28cb3a8fa5cbbd3c8d9520c, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4287143574
+    shapeRows:
+    - 111
+    unitBaseValue: 65
+    isEquipment: 0
+    typeTags:
+    - MATERIAL
+    - FILTER
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 5122981609993928787
+    initialContents: []
+  - id: chemistry_guide
+    displayName: "\u5316\u5B66\u5165\u95E8\u6307\u5357"
+    description: "\u7FFB\u65E7\u4E86\u7684\u624B\u518C\u3002\u5199\u7740\u68A6\u5C18\u3001\u5496\u5561\u56E0\u836F\u7247\u3001\u82AC\u592A\u7247\u7684\u5B8C\u6574\u5236\u6CD5\u3002\u53CC\u51FB\u7FFB\u5F00\uFF0C\u770B\u8FD9\u4E00\u5173\u8BE5\u600E\u4E48\u505A\u3002"
+    flavorText: "\u5C01\u9762\u6CA1\u5370\u4F5C\u8005\u3002\u6249\u9875\u8FB9\u89D2\u6709\u4EBA\u7528\u94C5\u7B14\u5199\u8FC7\u4E00\u53E5\u4EC0\u4E48\uFF0C\u53C8\u64E6\u6389\u4E86\u3002"
+    longDescription: 
+    spriteName: "\u901A\u7528\u4E66\u672C_g33_0_32x32"
+    sprite: {fileID: 21300000, guid: bf382657359be7e3fea761b2f2b6f99e, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4282276990
+    shapeRows:
+    - 11
+    - 11
+    unitBaseValue: 50
+    isEquipment: 0
+    typeTags:
+    - DOCUMENT
+    - IMPORTANT
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 5122981609993928801
+    initialContents: []
+  - id: energy_cell
+    displayName: "\u80FD\u91CF\u7535\u6C60"
+    description: "\u7ED9\u84B8\u53D1\u5668\u7528\u7684\u7535\u82AF\u3002\u4E00\u5757\u80FD\u6491\u516B\u4E2A\u5468\u671F\uFF0C\u7528\u5B8C\u5C31\u662F\u5E9F\u7535\u6C60\u3002"
+    flavorText: "\u5916\u58F3\u4E0A\u6709\u4E00\u5708\u624B\u5199\u7684\u523B\u75D5\uFF0C\u516B\u9053\u3002\u6570\u5230\u7B2C\u51E0\u9053\u5C31\u77E5\u9053\u8FD8\u5269\u591A\u5C11\u3002"
+    longDescription: 
+    spriteName: "\u7535\u6C60_g36_0_16x32"
+    sprite: {fileID: 21300000, guid: d062cf628212bb50816b4f1129508549, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4283849786
+    shapeRows:
+    - 1
+    - 1
+    unitBaseValue: 45
+    isEquipment: 0
+    typeTags:
+    - POWER
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 5122981609993928802
+    initialContents: []
+  - id: heating_plate
+    displayName: "\u52A0\u70ED\u5668"
+    description: "\u7ED9\u5BB9\u5668\u52A0\u70ED\u3002\u65CB\u94AE 26~160\xB0C \u53EF\u8C03
+      \u2014\u2014 \u914D\u65B9\u8981\u7684\u6E29\u5EA6\u5DEE\u5F88\u8FDC\uFF1A\u68A6\u5C18
+      40~60\xB0C\uFF0C\u5496\u5561\u56E0 80\xB0C \u4EE5\u4E0A\uFF0C\u82AC\u592A 110~130\xB0C\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u52A0\u70ED\u5668_g5_0_48x48"
+    sprite: {fileID: 21300000, guid: e42bd322b38886f3e3e93862dc21910f, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4288583830
+    shapeRows:
+    - 111
+    - 111
+    - 111
+    unitBaseValue: 250
+    isEquipment: 0
+    typeTags:
+    - MACHINE
+    manufacturer: 
+    chemicalRole: 4
+    traits:
+    - rid: 5122981609993928788
+    initialContents: []
+  - id: blender
+    displayName: "\u7814\u78E8\u673A"
+    description: "\u628A\u539F\u6599\u6253\u788E\uFF0C\u6210\u5206\u5168\u90E8\u5012\u8FDB\u63A5\u7740\u7684\u5BB9\u5668\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u7814\u78E8\u673A_g8_0_48x48"
+    sprite: {fileID: 21300000, guid: 05e8cade6180d6930945e4a5b238b821, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4288188812
+    shapeRows:
+    - 111
+    - 111
+    - 111
+    unitBaseValue: 200
+    isEquipment: 0
+    typeTags:
+    - MACHINE
+    manufacturer: 
+    chemicalRole: 4
+    traits:
+    - rid: 5122981609993928789
+    initialContents: []
+  - id: evaporator
+    displayName: "\u84B8\u53D1\u5668"
+    description: "\u62BD\u8D70\u53EF\u6325\u53D1\u7684\u6DB2\u4F53\uFF0C\u5269\u4E0B\u7684\u7559\u5728\u74F6\u91CC\u3002\u8981\u63A5\u7535\u548C\u998F\u51FA\u74F6\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u84B8\u53D1\u5668_g11_0_48x48"
+    sprite: {fileID: 21300000, guid: 3357a865e46fc9a4e5b36cab3fc64c1a, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4289504672
+    shapeRows:
+    - 111
+    - 111
+    - 111
+    unitBaseValue: 300
+    isEquipment: 0
+    typeTags:
+    - MACHINE
+    manufacturer: 
+    chemicalRole: 4
+    traits:
+    - rid: 5122981609993928790
+    initialContents: []
+  - id: chem_finisher
+    displayName: "\u5316\u5B66\u54C1\u63D0\u53D6\u673A"
+    description: "\u5C06\u5316\u5B66\u54C1\u52A0\u5DE5\u6210\u836F\u7247\uFF0C\u6216\u704C\u88C5\u8FDB\u836F\u5242\u74F6\u7B49\u5BB9\u5668\u3002\u7834\u65E7\u7684\u673A\u5668\u4F1A\u63BA\u5165
+      12% \u6C61\u67D3\u7269\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u5316\u5B66\u54C1\u63D0\u53D6\u673A_g14_0_48x48"
+    sprite: {fileID: 21300000, guid: 3bd8dff79fde8bc6028f2de4b4e3bf1b, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4289044123
+    shapeRows:
+    - 111
+    - 111
+    - 111
+    unitBaseValue: 300
+    isEquipment: 0
+    typeTags:
+    - MACHINE
+    manufacturer: 
+    chemicalRole: 4
+    traits:
+    - rid: 5122981609993928791
+    initialContents: []
+  - id: hydroponic
+    displayName: "\u6C34\u57F9\u673A"
+    description: "\u52A0\u6C34\u52A0\u79CD\u5B50\uFF0C\u6309\u5468\u671F\u57F9\u80B2\u4F5C\u7269\u3002\u6C34\u8D28\u51B3\u5B9A\u957F\u52BF\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6C34\u57F9\u673A_g34_0_48x48"
+    sprite: {fileID: 21300000, guid: e4bf49c6bda14229ad8084033e8a9eac, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4286754680
+    shapeRows:
+    - 111
+    - 111
+    - 111
+    unitBaseValue: 250
+    isEquipment: 0
+    typeTags:
+    - MACHINE
+    manufacturer: 
+    chemicalRole: 4
+    traits:
+    - rid: 5122981609993928792
+    initialContents: []
+  - id: analyzer
+    displayName: "\u6C34\u5206\u68C0\u6D4B\u5668"
+    description: "\u62FF\u5B83\u70B9\u4E00\u4E0B\u5BB9\u5668\uFF0C\u8BFB\u51FA\u91CC\u9762\u7684\u6210\u5206\u4E0E\u542B\u91CF\u3002\u4E0D\u6D88\u8017\u4EFB\u4F55\u4E1C\u897F\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6C34\u5206\u68C0\u6D4B\u5668_g25_0_16x48"
+    sprite: {fileID: 21300000, guid: 36c474f8c7c8064608e816d08de4e291, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4289905864
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 350
+    isEquipment: 0
+    typeTags:
+    - TOOL
+    manufacturer: 
+    chemicalRole: 5
+    traits:
+    - rid: 5122981609993928793
+    initialContents: []
+  - id: hatchet
+    displayName: "\u65A7\u5934"
+    description: "\u628A\u5B83\u62D6\u5230\u6C34\u57F9\u673A\u4E0A\uFF0C\u780D\u6389\u91CC\u9762\u7684\u690D\u682A\u3002\u690D\u682A\u4E0D\u8FD4\u8FD8\u4EFB\u4F55\u4E1C\u897F\u3002"
+    flavorText: "\u5203\u53E3\u6709\u51E0\u5904\u5377\u4E86\uFF0C\u780D\u690D\u682A\u8FD8\u662F\u591F\u7528\u7684\u3002"
+    longDescription: 
+    spriteName: "\u65A7\u5934_g40_0_16x48"
+    sprite: {fileID: 21300000, guid: 8c97a055c9ad46a9986d2c7e68b04e39, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4288719002
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 55
+    isEquipment: 0
+    typeTags:
+    - TOOL
+    - WEAPON
+    manufacturer: 
+    chemicalRole: 5
+    traits:
+    - rid: 8415909424809640018
+    initialContents: []
+  - id: nutrient_tablet
+    displayName: "\u6C34\u57F9\u8425\u517B\u7247"
+    description: "\u4E00\u7247\u80FD\u6EB6\u8FDB\u6C34\u7684\u77FF\u7269\u76D0\u3002\u62D6\u5230\u88C5\u6C34\u7684\u5BB9\u5668\u4E0A\uFF0C\u6C34\u91CC\u5C31\u591A 15ml \u77FF\u7269\u3002\u6C34\u57F9\u7684\u5E84\u7A3C\u9760\u5B83\u5403\u996D\u3002"
+    flavorText: "\u94DD\u7B94\u91CC\u5269\u6700\u540E\u4E24\u7247\uFF0C\u8FB9\u89D2\u88AB\u538B\u6210\u4E86\u7C89\u3002"
+    longDescription: 
+    spriteName: "\u8425\u517B\u7247_16x16"
+    sprite: {fileID: 21300000, guid: 5d1c4469d1a348019929ff4da07ba16a, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4289909454
+    shapeRows:
+    - 1
+    unitBaseValue: 5
+    isEquipment: 0
+    typeTags:
+    - FARMING_SUPPLIES
+    manufacturer: 
+    chemicalRole: 3
+    traits:
+    - rid: 8415909424809640019
+    initialContents: []
+  - id: dream_dust
+    displayName: "\u68A6\u5C18"
+    description: "\u4E0B\u5C42\u533A\u81EA\u5236\u7684\u4E00\u79CD\u5EC9\u4EF7\u5174\u594B\u7C89\u3002\u88AB\u7528\u6765\u6682\u65F6\u5FD8\u5374\u7A7A\u95F4\u7AD9\u91CC\u7684\u73B0\u5B9E\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u68A6\u5C18_g27_0_16x16"
+    sprite: {fileID: 21300000, guid: 214354694a699409d9cc03f53cf20f88, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4290670226
+    shapeRows:
+    - 1
+    unitBaseValue: 18
+    isEquipment: 0
+    typeTags:
+    - MEDICAL
+    - NARCOTIC
+    - SUBSTANCE
+    - CONTRABAND
+    manufacturer: 
+    chemicalRole: 3
+    traits:
+    - rid: 5122981609993928794
+    initialContents: []
+  - id: nightmare_dust
+    displayName: "\u68A6\u9B47\u5C18"
+    description: "\u517C\u5177\u6BD2\u836F\u548C\u81F4\u5E7B\u5242\u4F5C\u7528\u7684\u7EC6\u7C89\u672B\u3002\u5927\u5242\u91CF\u53EF\u81F4\u547D\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u68A6\u9B47\u5C18_g27_1_16x16"
+    sprite: {fileID: 21300000, guid: 1ca58e4456dc92fe3a52b97060f9730c, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4282266744
+    shapeRows:
+    - 1
+    unitBaseValue: 36
+    isEquipment: 0
+    typeTags:
+    - POISON
+    - CONTRABAND
+    manufacturer: 
+    chemicalRole: 3
+    traits:
+    - rid: 5122981609993928795
+    initialContents: []
+  - id: caffeine_pill
+    displayName: "\u5496\u5561\u56E0\u836F\u7247"
+    description: "\u7528\u4E0A\u5C42\u533A\u5496\u5561\u5385\u7684\u6B8B\u6E23\u63D0\u70BC\u800C\u6210\u3002\u957F\u65F6\u95F4\u8F6E\u73ED\u7684\u4EBA\u9760\u5B83\u6491\u7740\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u5496\u5561\u56E0\u836F\u54C1_g27_2_16x16"
+    sprite: {fileID: 21300000, guid: aef6bfc624fc05d9b489ca636c339012, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4291090142
+    shapeRows:
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags:
+    - MEDICAL
+    - HOUSEHOLD_GOOD
+    manufacturer: 
+    chemicalRole: 3
+    traits:
+    - rid: 5122981609993928796
+    initialContents: []
+  - id: zyanide_pill
+    displayName: "\u5C71\u5948\u5FB7\u7247"
+    description: "\u4E00\u79CD\u8D77\u6548\u8FC5\u901F\u4E14\u81F4\u547D\u7684\u5316\u5408\u7269\u3002\u8BF7\u8C28\u614E\u5904\u7406\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u5C71\u5948\u5FB7\u7247_g27_12_16x16"
+    sprite: {fileID: 21300000, guid: 87f1c69ced56443387c77a7fecf1a586, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4286618720
+    shapeRows:
+    - 1
+    unitBaseValue: 33
+    isEquipment: 0
+    typeTags:
+    - POISON
+    - CONTRABAND
+    manufacturer: 
+    chemicalRole: 3
+    traits:
+    - rid: 5122981609993928797
+    initialContents: []
+  - id: birth_control_pill
+    displayName: "\u907F\u5B55\u836F"
+    description: "\u9632\u6B62\u6000\u5B55\u7684\u836F\u7247\u3002\u96CC\u6FC0\u7D20\u548C\u5B55\u6FC0\u7D20\u7684\u7ED3\u5408\u4F53\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u907F\u5B55\u836F_g27_15_16x16"
+    sprite: {fileID: 21300000, guid: ede1a7bccb4246f3b7478c411e6e07f8, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4291345122
+    shapeRows:
+    - 1
+    unitBaseValue: 15
+    isEquipment: 0
+    typeTags:
+    - MEDICAL
+    manufacturer: 
+    chemicalRole: 3
+    traits:
+    - rid: 5122981609993928798
+    initialContents: []
+  - id: fanta_pill
+    displayName: "\u82AC\u592A\u7247"
+    description: "\u6781\u6613\u6210\u763E\u3001\u6781\u5EA6\u5371\u9669\u4E14\u5EC9\u4EF7\u7684\u5408\u6210\u963F\u7247\u7C7B\u836F\u7269\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u82AC\u592A\u7247_oxycodone_16x16"
+    sprite: {fileID: 21300000, guid: 1109cfde46114994ae019cf9a1fdb552, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4289491618
+    shapeRows:
+    - 1
+    unitBaseValue: 12
+    isEquipment: 0
+    typeTags:
+    - MEDICAL
+    - NARCOTIC
+    - SUBSTANCE
+    - CONTRABAND
+    manufacturer: 
+    chemicalRole: 3
+    traits:
+    - rid: 5122981609993928799
+    initialContents: []
+  - id: pink_alt_injector
+    displayName: "\u514D\u75AB\u5B81\u6CE8\u5C04\u5668"
+    description: "\u4E00\u6B21\u6027\u7684\u514D\u75AB\u8C03\u8282\u6CE8\u5C04\u5668\u3002\u8FD9\u652F\u7684\u5C01\u53E3\u6709\u70B9\u4E0D\u5BF9\u52B2\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u514D\u75AB\u5B81\u6CE8\u5C04\u5668_g26_0_16x64"
+    sprite: {fileID: 21300000, guid: 596a69ac27bc52ece74ed2e7c2b301cd, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4290685154
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 50
+    isEquipment: 0
+    typeTags:
+    - MEDICAL
+    manufacturer: 
+    chemicalRole: 3
+    traits:
+    - rid: 5122981609993928800
+    initialContents: []
+  - id: restricted_chemical
+    displayName: "\u5316\u5B66\u7528\u54C1\uFF08\u7BA1\u5236\uFF09"
+    description: "\u4E00\u6279\u7528\u4E8E\u5236\u9020\u9EBB\u9189\u54C1\u6216\u70B8\u836F\u7684\u7BA1\u5236\u5316\u5B66\u7528\u54C1\u3002\u62C6\u5F00\u80FD\u5F97\u5230\u524D\u4F53\u4E0E\u8FD8\u539F\u5242\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u5316\u5B66\u8BD5\u5242_g28_0_32x32"
+    sprite: {fileID: 21300000, guid: f3f84360c91e9e451c9f91854b16d1a0, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4284520114
+    shapeRows:
+    - 11
+    - 11
+    unitBaseValue: 100
+    isEquipment: 0
+    typeTags:
+    - CHEMICAL_SUPPLIES
+    - CONTRABAND
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: nutrifruit_seed
+    displayName: "\u8425\u517B\u679C\u79CD\u5B50"
+    description: "\u53EF\u79CD\u8FDB\u6C34\u57F9\u673A\u3002\u57FA\u7840\u4EA7\u51FA
+      nutrifruit \xD75\uFF08\u5B9E\u9645\u6570\u91CF\u968F\u57FA\u56E0\u6D6E\u52A8\uFF09\uFF0C\u6536\u83B7\u65F6\u56DE\u79CD\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u8425\u517B\u679C\u79CD\u5B50_g35_0_16x16"
+    sprite: {fileID: 21300000, guid: 1a30c3d20b1f443bad283a41a893b602, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4288078532
+    shapeRows:
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags:
+    - SEED
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: kotton_seed
+    displayName: "\u79D1\u987F\u68C9\u79CD\u5B50"
+    description: "\u53EF\u79CD\u8FDB\u6C34\u57F9\u673A\u3002\u57FA\u7840\u4EA7\u51FA
+      kotton_fiber \xD79\uFF08\u5B9E\u9645\u6570\u91CF\u968F\u57FA\u56E0\u6D6E\u52A8\uFF09\uFF0C\u6536\u83B7\u65F6\u56DE\u79CD\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u79D1\u987F\u68C9\u79CD\u5B50_g35_1_16x16"
+    sprite: {fileID: 21300000, guid: 88e17d8e75754f58b635eb2823f5161c, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4291878626
+    shapeRows:
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags:
+    - SEED
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: dream_cap_seed
+    displayName: "\u68A6\u5E3D\u83C7\u79CD\u5B50"
+    description: "\u53EF\u79CD\u8FDB\u6C34\u57F9\u673A\u3002\u57FA\u7840\u4EA7\u51FA
+      dream_cap \xD78\uFF08\u5B9E\u9645\u6570\u91CF\u968F\u57FA\u56E0\u6D6E\u52A8\uFF09\uFF0C\u6536\u83B7\u65F6\u56DE\u79CD\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u68A6\u5E3D\u83C7\u79CD\u5B50_g35_2_16x16"
+    sprite: {fileID: 21300000, guid: e99cc9365fb04b199aa4686570d5bbc8, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4292915918
+    shapeRows:
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags:
+    - SEED
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: fillerweed_seed
+    displayName: "\u586B\u5145\u8349\u79CD\u5B50"
+    description: "\u53EF\u79CD\u8FDB\u6C34\u57F9\u673A\u3002\u57FA\u7840\u4EA7\u51FA
+      fillerweed \xD74\uFF08\u5B9E\u9645\u6570\u91CF\u968F\u57FA\u56E0\u6D6E\u52A8\uFF09\uFF0C\u6536\u83B7\u65F6\u56DE\u79CD\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u586B\u5145\u8349\u79CD\u5B50_g35_3_16x16"
+    sprite: {fileID: 21300000, guid: 4d81c1a03bb747888d37aa1b7109f559, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4291089074
+    shapeRows:
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags:
+    - SEED
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: hydroreed_seed
+    displayName: "\u6C34\u82C7\u79CD\u5B50"
+    description: "\u53EF\u79CD\u8FDB\u6C34\u57F9\u673A\u3002\u57FA\u7840\u4EA7\u51FA
+      hydroreed \xD70\uFF08\u5B9E\u9645\u6570\u91CF\u968F\u57FA\u56E0\u6D6E\u52A8\uFF09\uFF0C\u6536\u83B7\u65F6\u56DE\u79CD\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6C34\u82C7\u79CD\u5B50_g35_4_16x16"
+    sprite: {fileID: 21300000, guid: ef3fe9b4864c453389e1eb27ed155efc, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4293056168
+    shapeRows:
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags:
+    - SEED
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: bloomberry_seed
+    displayName: "\u84DD\u8393\u82B1\u79CD\u5B50"
+    description: "\u53EF\u79CD\u8FDB\u6C34\u57F9\u673A\u3002\u57FA\u7840\u4EA7\u51FA
+      bloomberry \xD78\uFF08\u5B9E\u9645\u6570\u91CF\u968F\u57FA\u56E0\u6D6E\u52A8\uFF09\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u84DD\u8393\u82B1\u79CD\u5B50_g35_5_16x16"
+    sprite: {fileID: 21300000, guid: a7b1ab020435471dba4568ec381ca8d9, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4291080424
+    shapeRows:
+    - 1
+    unitBaseValue: 10
+    isEquipment: 0
+    typeTags:
+    - SEED
+    manufacturer: 
+    chemicalRole: 0
+    traits: []
+    initialContents: []
+  - id: dna_disk
+    displayName: "DNA \u78C1\u76D8"
+    description: "\u4E00\u5757\u7A7A\u767D\u7684\u6570\u636E\u8F7D\u4F53\u3002\u653E\u8FDB
+      DNA \u64CD\u4F5C\u53F0\uFF0C\u80FD\u628A\u79CD\u5B50\u7684\u4E00\u6761\u7279\u6027\u5199\u4E0B\u6765\u3002\u5199\u5B8C\u5C31\u5E26\u7740\u90A3\u5F20\u8138\u7684\u56FE\u3002"
+    flavorText: "\u8FB9\u7F18\u6709\u4E00\u5708\u5F88\u6D45\u7684\u5212\u75D5\uFF0C\u50CF\u662F\u88AB\u4EBA\u53CD\u590D\u63D2\u8FDB\u540C\u4E00\u4E2A\u69FD\u91CC\u3002"
+    longDescription: 
+    spriteName: "DNA\u78C1\u76D8_\u7A7A_g38_0_16x16"
+    sprite: {fileID: 21300000, guid: 36d238ee3cca43e5af5230160073d81e, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4287919200
+    shapeRows:
+    - 1
+    unitBaseValue: 120
+    isEquipment: 0
+    typeTags:
+    - TOOL
+    - DATA
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640003
+    initialContents: []
+  - id: dna_manipulator
+    displayName: "DNA \u64CD\u4F5C\u53F0"
+    description: "\u628A\u78C1\u76D8\u4E0A\u7684\u7279\u6027\u5199\u8FDB\u79CD\u5B50\uFF0C\u6216\u8005\u4ECE\u79CD\u5B50\u62BD\u4E00\u6761\u51FA\u6765\u3002\u6539\u9020\u4F1A\u8BA9\u79CD\u5B50\u53D1\u70ED\uFF0C\u8D8A\u6539\u8D8A\u96BE\u3002"
+    flavorText: "\u53F0\u9762\u4E0A\u6709\u4E00\u5708\u88AB\u78E8\u767D\u7684\u5706\u75D5\uFF0C\u662F\u79CD\u5B50\u76D8\u53CD\u590D\u653E\u4E0A\u53BB\u7559\u4E0B\u7684\u3002"
+    longDescription: 
+    spriteName: "DNA\u64CD\u4F5C\u53F0_g37_0_48x48"
+    sprite: {fileID: 21300000, guid: 961a3f01b8364194babdee2b3caddfea, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4290680440
+    shapeRows:
+    - 111
+    - 111
+    - 111
+    unitBaseValue: 400
+    isEquipment: 0
+    typeTags:
+    - MACHINE
+    manufacturer: 
+    chemicalRole: 4
+    traits:
+    - rid: 8415909424809640004
+    initialContents: []
+  - id: water_purifier
+    displayName: "\u51C0\u6C34\u5668"
+    description: "\u628A\u6C34\u91CC\u7684\u6742\u8D28\u6309\u9897\u7C92\u5927\u5C0F\u4E00\u5C42\u5C42\u62BD\u6389\u3002\u9664\u5230
+      99% \u5C31\u5230\u5934\u4E86\uFF0C\u60F3\u66F4\u7EAF\u5F97\u9760\u54C1\u8D28\u6A21\u7EC4\u3002"
+    flavorText: "\u4E09\u6839\u6EE4\u82AF\uFF0C\u4E24\u6839\u662F\u771F\u7684\u3002"
+    longDescription: 
+    spriteName: "\u51C0\u6C34\u5668_48x64"
+    sprite: {fileID: 21300000, guid: fa183c88397b472494640f83f2394c69, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4290685580
+    shapeRows:
+    - 111
+    - 111
+    - 111
+    - 111
+    unitBaseValue: 250
+    isEquipment: 0
+    typeTags:
+    - MACHINE
+    manufacturer: 
+    chemicalRole: 4
+    traits:
+    - rid: 8415909424809640005
+    initialContents: []
+  - id: module_performance
+    displayName: "\u6027\u80FD\u6A21\u7EC4"
+    description: "\u901A\u7528\u6A21\u7EC4\u3002\u5904\u7406\u901F\u5EA6 +16%\u3002\u4EC0\u4E48\u673A\u5668\u90FD\u6536\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_\u6027\u80FD_16x16"
+    sprite: {fileID: 21300000, guid: f1e63abde4cc45ca9f37ef36767c650f, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4284243150
+    shapeRows:
+    - 11
+    - 11
+    unitBaseValue: 70
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640006
+    initialContents: []
+  - id: module_efficiency
+    displayName: "\u6548\u7387\u6A21\u7EC4"
+    description: "\u901A\u7528\u6A21\u7EC4\u3002\u80FD\u8017 \u221216%\u3002\u4EC0\u4E48\u673A\u5668\u90FD\u6536\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_\u6548\u7387_16x16"
+    sprite: {fileID: 21300000, guid: 3c0ffb94ab77493186fcbce72e1d892e, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4285968506
+    shapeRows:
+    - 11
+    - 11
+    unitBaseValue: 70
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640007
+    initialContents: []
+  - id: module_quality
+    displayName: "\u54C1\u8D28\u6A21\u7EC4"
+    description: "\u901A\u7528\u6A21\u7EC4\u3002\u54C1\u8D28 +8%\uFF08DNA \u64CD\u4F5C\u53F0\u4E0A\u6298\u7B97\u4E3A\u6210\u529F\u7387
+      +4%\uFF09\u3002\u4EC0\u4E48\u673A\u5668\u90FD\u6536\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_\u54C1\u8D28_16x16"
+    sprite: {fileID: 21300000, guid: 4074fd413a274de0a5ea012c2f8594a4, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4285318358
+    shapeRows:
+    - 11
+    - 11
+    unitBaseValue: 70
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640008
+    initialContents: []
+  - id: chem_module
+    displayName: "\u5316\u5B66\u6A21\u7EC4"
+    description: "\u7814\u78E8\u673A\u4E13\u5C5E\u3002\u6BCF\u63D2\u4E00\u4EF6\uFF0C\u7814\u78E8\u635F\u8017
+      35% \u2192 20% \u2192 10% \u2192 5% \u4E00\u6863\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_\u5316\u5B66_16x16"
+    sprite: {fileID: 21300000, guid: 9a43a51990604617918dbb065450a0d2, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4290677880
+    shapeRows:
+    - 11
+    - 11
+    unitBaseValue: 250
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640009
+    initialContents: []
+  - id: farm_module_nutrifruit
+    displayName: "\u8425\u517B\u679C\u589E\u4EA7\u6A21\u7EC4"
+    description: "\u6C34\u57F9\u673A\u4E13\u5C5E\u3002\u6536\u83B7\u8425\u517B\u679C\u65F6\u989D\u5916\u591A\u4EA7
+      1 \u4EF6\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_\u6C34\u57F9_\u8425\u517B\u679C"
+    sprite: {fileID: 21300000, guid: 3b24cbc8e5c7455cace773b3d3fdd9fc, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4286758550
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 150
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640010
+    initialContents: []
+  - id: farm_module_fillerweed
+    displayName: "\u586B\u5145\u8349\u589E\u4EA7\u6A21\u7EC4"
+    description: "\u6C34\u57F9\u673A\u4E13\u5C5E\u3002\u6536\u83B7\u586B\u5145\u8349\u65F6\u989D\u5916\u591A\u4EA7
+      4 \u4EF6\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_\u6C34\u57F9_\u586B\u5145\u8349"
+    sprite: {fileID: 21300000, guid: 8d4e678c6e8a4fb5925d3605590c88fc, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4286100138
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 115
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640011
+    initialContents: []
+  - id: farm_module_hydroreed
+    displayName: "\u6C34\u82C7\u589E\u4EA7\u6A21\u7EC4"
+    description: "\u6C34\u57F9\u673A\u4E13\u5C5E\u3002\u6536\u83B7\u6C34\u82C7\u65F6\u989D\u5916\u591A\u4EA7
+      1 \u4EF6\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_\u6C34\u57F9_\u6C34\u82C7"
+    sprite: {fileID: 21300000, guid: 533fbbfdc49e4812a60a64e404ec4a1b, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4289507446
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 105
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640012
+    initialContents: []
+  - id: farm_module_dreamcap
+    displayName: "\u68A6\u5E3D\u83C7\u589E\u4EA7\u6A21\u7EC4"
+    description: "\u6C34\u57F9\u673A\u4E13\u5C5E\u3002\u6536\u83B7\u68A6\u5E3D\u83C7\u65F6\u989D\u5916\u591A\u4EA7
+      2 \u4EF6\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_\u6C34\u57F9_\u68A6\u5E3D\u83C7"
+    sprite: {fileID: 21300000, guid: 916275c811c14045ac31a5d9b425fdd3, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4290677928
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 150
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640013
+    initialContents: []
+  - id: dna_module_stabilizer
+    displayName: "\u7A33\u5B9A\u5668\u6A21\u7EC4"
+    description: "DNA \u64CD\u4F5C\u53F0\u4E13\u5C5E\u3002\u63D2\u7740\u5B83\uFF0C\u62BD\u79BB\u5931\u8D25\u4E5F\u53EA\u662F\u5931\u8D25\uFF1B\u6CA1\u63D2\uFF0C\u62BD\u79BB\u6210\u8D25\u90FD\u4F1A\u9500\u6BC1\u79CD\u5B50\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_DNA_\u7A33\u5B9A\u5668"
+    sprite: {fileID: 21300000, guid: a1d33a58b2644bd48ba9063b1e0f7cbb, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4291335810
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 500
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640014
+    initialContents: []
+  - id: dna_module_positive_filter
+    displayName: "\u6B63\u8FC7\u6EE4\u6A21\u7EC4"
+    description: "DNA \u64CD\u4F5C\u53F0\u4E13\u5C5E\u3002\u62BD\u79BB\u6C60\u53EA\u7559\u975E\u8D1F\u9762\u7279\u6027\u3002\u548C\u8D1F\u8FC7\u6EE4\u540C\u65F6\u63D2\u7740\u4EC0\u4E48\u90FD\u62BD\u4E0D\u51FA\u6765\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_DNA_\u6B63\u8FC7\u6EE4"
+    sprite: {fileID: 21300000, guid: 616218d2154a4585b598baf2ba24afe1, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4286758520
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 500
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640015
+    initialContents: []
+  - id: dna_module_negative_filter
+    displayName: "\u8D1F\u8FC7\u6EE4\u6A21\u7EC4"
+    description: "DNA \u64CD\u4F5C\u53F0\u4E13\u5C5E\u3002\u62BD\u79BB\u6C60\u53EA\u7559\u8D1F\u9762\u7279\u6027\uFF08\u4E13\u6536\u574F\u76D8\u5B50\uFF09\u3002\u548C\u6B63\u8FC7\u6EE4\u540C\u65F6\u63D2\u7740\u4EC0\u4E48\u90FD\u62BD\u4E0D\u51FA\u6765\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_DNA_\u8D1F\u8FC7\u6EE4"
+    sprite: {fileID: 21300000, guid: 2a204877c04048fcb10247cb2fa42e7c, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4285427396
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 500
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640016
+    initialContents: []
+  - id: dna_module_precision
+    displayName: "\u7CBE\u5EA6\u6A21\u7EC4"
+    description: "DNA \u64CD\u4F5C\u53F0\u4E13\u5C5E\u3002\u63D2\u7740\u5B83\uFF0C\u9762\u677F\u4E0A\u7684\u7279\u6027\u9009\u62E9\u5668\u624D\u4F1A\u751F\u6548\uFF08\u6307\u5B9A\u62BD\u53D6\uFF09\u3002"
+    flavorText: 
+    longDescription: 
+    spriteName: "\u6A21\u7EC4_DNA_\u7CBE\u5EA6"
+    sprite: {fileID: 21300000, guid: 027d1113674d4ecf9d554be1d7434ae5, type: 3}
+    tint:
+      serializedVersion: 2
+      rgba: 4291986040
+    shapeRows:
+    - 1
+    - 1
+    - 1
+    - 1
+    unitBaseValue: 1000
+    isEquipment: 0
+    typeTags:
+    - MODULE
+    manufacturer: 
+    chemicalRole: 0
+    traits:
+    - rid: 8415909424809640017
+    initialContents: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 8415909424809640018
+      type: {class: HatchetTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data: 
+    - rid: 5122981609993928771
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 120
+        capacityMl: 1
+        graduated: 1
+        dropper: 1
+        draws: 1
+        transparent: 0
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 1ml
+    - rid: 5122981609993928772
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 10
+        capacityMl: 5
+        graduated: 1
+        dropper: 1
+        draws: 1
+        transparent: 0
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 5ml
+    - rid: 5122981609993928773
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 7
+        capacityMl: 25
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 25ml
+    - rid: 5122981609993928774
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 10
+        capacityMl: 50
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 50ml
+    - rid: 5122981609993928775
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 15
+        capacityMl: 100
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 100ml
+    - rid: 5122981609993928776
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 5
+        capacityMl: 750
+        graduated: 0
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 750ml
+    - rid: 5122981609993928777
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 9
+        capacityMl: 2000
+        graduated: 0
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 2l
+    - rid: 5122981609993928778
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 25
+        capacityMl: 2000
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 1
+        sheetPage: 3
+        liquidSpriteKey: filter_bottle
+    - rid: 5122981609993928779
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 3
+        capacityMl: 250
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 
+    - rid: 5122981609993928780
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 3
+        capacityMl: 250
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 
+    - rid: 5122981609993928781
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 3
+        capacityMl: 250
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 
+    - rid: 5122981609993928782
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 3
+        capacityMl: 150
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 
+    - rid: 5122981609993928783
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 3
+        capacityMl: 250
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 
+    - rid: 5122981609993928784
+      type: {class: LiquidContainerTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        containerPrice: 3
+        capacityMl: 250
+        graduated: 1
+        dropper: 0
+        draws: 0
+        transparent: 1
+        filter: 0
+        sheetPage: 3
+        liquidSpriteKey: 
+    - rid: 5122981609993928785
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 32.5
+        blendable: 1
+        soluble: 0
+        composition:
+        - id: dream_cap_mush
+          microLiters: 27333
+        - id: water
+          microLiters: 4000
+        - id: protein
+          microLiters: 2000
+        - id: mineral
+          microLiters: 500
+        - id: microbe
+          microLiters: 2000
+        - id: physical_contaminant
+          microLiters: 2000
+    - rid: 5122981609993928786
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 80
+        blendable: 1
+        soluble: 0
+        composition:
+        - id: coffee_mush
+          microLiters: 25840
+        - id: fat
+          microLiters: 8000
+        - id: physical_contaminant
+          microLiters: 8000
+        - id: protein
+          microLiters: 8000
+        - id: caffeine
+          microLiters: 4400
+        - id: water
+          microLiters: 3200
+    - rid: 5122981609993928787
+      type: {class: FilterTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        filterSize: 150
+        maxDurability: 1000
+    - rid: 5122981609993928788
+      type: {class: HeatingMachineTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        kind: 2
+        cycleSeconds: 1
+        powerPerCycle: 0
+        modeOneFactor: 10
+        modeTwoFactor: 30
+        minTargetTempC: 26
+        maxTargetTempC: 160
+        tempStepC: 5
+    - rid: 5122981609993928789
+      type: {class: BlendingMachineTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        kind: 0
+        cycleSeconds: 8
+        powerPerCycle: 0
+        lossPercent: 35
+    - rid: 5122981609993928790
+      type: {class: EvaporatingMachineTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        kind: 1
+        cycleSeconds: 8
+        powerPerCycle: 1
+        ulPerCycle: 300000
+    - rid: 5122981609993928791
+      type: {class: MachineTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        kind: 3
+        cycleSeconds: 8
+        powerPerCycle: 0
+    - rid: 5122981609993928792
+      type: {class: HydroponicMachineTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        kind: 4
+        cycleSeconds: 8
+        powerPerCycle: 1
+        processingSpeed: 8
+    - rid: 5122981609993928793
+      type: {class: ProbeTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data: 
+    - rid: 5122981609993928794
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 2
+        blendable: 1
+        soluble: 1
+        composition:
+        - id: dream_cap_extract
+          microLiters: 1400
+        - id: physical_contaminant
+          microLiters: 200
+        - id: chemical_contaminant
+          microLiters: 200
+        - id: starch
+          microLiters: 200
+    - rid: 5122981609993928795
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 4
+        blendable: 1
+        soluble: 1
+        composition:
+        - id: nightmare_extract
+          microLiters: 2800
+        - id: physical_contaminant
+          microLiters: 400
+        - id: chemical_contaminant
+          microLiters: 400
+        - id: starch
+          microLiters: 400
+    - rid: 5122981609993928796
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 5
+        blendable: 1
+        soluble: 1
+        composition:
+        - id: caffeine
+          microLiters: 3500
+        - id: physical_contaminant
+          microLiters: 500
+        - id: chemical_contaminant
+          microLiters: 500
+        - id: starch
+          microLiters: 500
+    - rid: 5122981609993928797
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 0.6
+        blendable: 1
+        soluble: 1
+        composition:
+        - id: zyanide
+          microLiters: 1000
+        - id: physical_contaminant
+          microLiters: 60
+        - id: chemical_contaminant
+          microLiters: 60
+        - id: starch
+          microLiters: 60
+    - rid: 5122981609993928798
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 0.1
+        blendable: 1
+        soluble: 1
+        composition:
+        - id: contraceptive
+          microLiters: 70
+        - id: physical_contaminant
+          microLiters: 10
+        - id: chemical_contaminant
+          microLiters: 10
+        - id: starch
+          microLiters: 10
+    - rid: 5122981609993928799
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 0.5
+        blendable: 1
+        soluble: 1
+        composition:
+        - id: fanta
+          microLiters: 350
+        - id: physical_contaminant
+          microLiters: 50
+        - id: chemical_contaminant
+          microLiters: 50
+        - id: starch
+          microLiters: 50
+    - rid: 5122981609993928800
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 4
+        blendable: 1
+        soluble: 1
+        composition:
+        - id: nomore
+          microLiters: 2100
+        - id: physical_contaminant
+          microLiters: 633
+        - id: chemical_contaminant
+          microLiters: 633
+        - id: starch
+          microLiters: 634
+    - rid: 5122981609993928801
+      type: {class: GuideBookTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        procedureId: 
+    - rid: 5122981609993928802
+      type: {class: PowerCellTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        maxCharge: 8
+    - rid: 8415909424809640003
+      type: {class: DnaDiskTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data: 
+    - rid: 8415909424809640004
+      type: {class: DnaMachineTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        kind: 5
+        cycleSeconds: 1
+        powerPerCycle: 0
+        hasStabilizer: 0
+    - rid: 8415909424809640005
+      type: {class: MachineTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        kind: 6
+        cycleSeconds: 8
+        powerPerCycle: 1
+    - rid: 8415909424809640006
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 0
+        performanceBonus: 16
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 0
+        yieldBonus: 0
+        targetHarvestId: 
+    - rid: 8415909424809640007
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 0
+        performanceBonus: 0
+        efficiencyBonus: 16
+        qualityBonus: 0
+        effect: 0
+        yieldBonus: 0
+        targetHarvestId: 
+    - rid: 8415909424809640008
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 0
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 8
+        effect: 0
+        yieldBonus: 0
+        targetHarvestId: 
+    - rid: 8415909424809640009
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 2
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 0
+        yieldBonus: 0
+        targetHarvestId: 
+    - rid: 8415909424809640010
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 1
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 1
+        yieldBonus: 1
+        targetHarvestId: nutrifruit
+    - rid: 8415909424809640011
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 1
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 1
+        yieldBonus: 4
+        targetHarvestId: fillerweed
+    - rid: 8415909424809640012
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 1
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 1
+        yieldBonus: 1
+        targetHarvestId: hydroreed
+    - rid: 8415909424809640013
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 1
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 1
+        yieldBonus: 2
+        targetHarvestId: dream_cap
+    - rid: 8415909424809640014
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 3
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 2
+        yieldBonus: 0
+        targetHarvestId: 
+    - rid: 8415909424809640015
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 3
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 3
+        yieldBonus: 0
+        targetHarvestId: 
+    - rid: 8415909424809640016
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 3
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 4
+        yieldBonus: 0
+        targetHarvestId: 
+    - rid: 8415909424809640017
+      type: {class: ModuleTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        moduleType: 3
+        performanceBonus: 0
+        efficiencyBonus: 0
+        qualityBonus: 0
+        effect: 5
+        yieldBonus: 0
+        targetHarvestId: 
+    - rid: 8415909424809640019
+      type: {class: ChemicalTrait, ns: PSInventory.Core, asm: Assembly-CSharp}
+      data:
+        weightGrams: 2
+        blendable: 1
+        soluble: 1
+        composition:
+        - id: mineral
+          microLiters: 15000

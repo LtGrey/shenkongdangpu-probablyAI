@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fc1d4284cc672e4a8dcbc3f74608701, type: 3}
+  m_Name: UISettings
+  m_EditorClassIdentifier: 
+  gridSize: 16
+  titleHeight: 44
+  fontWidth: 8
+  fontHeight: 16
+  titleFontSize: 12
+  dragOpacity: 0.7
+  snapAnimationSpeed: 20
+  showGrid: 1
+  panelBackground:
+    serializedVersion: 2
+    rgba: 4279899154
+  titleBarBackground:
+    serializedVersion: 2
+    rgba: 4281739814
+  cellBackground:
+    serializedVersion: 2
+    rgba: 4280885535
+  cellBorder:
+    serializedVersion: 2
+    rgba: 4282660916
+  cellWall:
+    serializedVersion: 2
+    rgba: 4279307532
+  validHighlight:
+    serializedVersion: 2
+    rgba: 2361774415
+  invalidHighlight:
+    serializedVersion: 2
+    rgba: 2354337000
+  mayHighlight:
+    serializedVersion: 2
+    rgba: 2027328604
+  textColor:
+    serializedVersion: 2
+    rgba: 4292002482

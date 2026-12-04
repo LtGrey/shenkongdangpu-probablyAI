@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3dbf59dae3ac4a53a9a04926fd71a357, type: 3}
+  m_Name: LevelCatalog
+  m_EditorClassIdentifier: 
+  levels:
+  - id: hydroponic_demo
+    displayName: 水培工坊
+    subtitle: HYDROPONICS · 水质决定长势
+    sceneName: HydroponicScene
+    presetResource: 
+    hydroponicResource: Hydroponics/HydroponicPreset_Demo
+    goalItemId: 
+    goalText: 
+    tint: {r: 0.470588, g: 0.686275, b: 0.509804, a: 1.0}
+    order: 40
+    locked: 0
+  - id: hydroponic_dnalab
+    displayName: 基因工坊
+    subtitle: "DNA · 抽离 → 写入 → 回种洗热"
+    sceneName: HydroponicScene
+    presetResource: 
+    hydroponicResource: Hydroponics/HydroponicPreset_DnaLab
+    goalItemId: 
+    goalText: 
+    tint: {r: 0.572549, g: 0.517647, b: 0.768627, a: 1.0}
+    order: 50
+    locked: 0
+  - id: hydroponic_dnaneg
+    displayName: 基因工坊 · 劣株
+    subtitle: "DNA · 负特性与它的盘"
+    sceneName: HydroponicScene
+    presetResource: 
+    hydroponicResource: Hydroponics/HydroponicPreset_DnaNegative
+    goalItemId: 
+    goalText: 
+    tint: {r: 0.658824, g: 0.462745, b: 0.501961, a: 1.0}
+    order: 60
+    locked: 0
+  - id: chem_dream_dust
+    displayName: 第一章 · 梦尘
+    subtitle: "化学入门指南 · 研磨 → 萃取 → 蒸发 → 成型"
+    sceneName: HydroponicScene
+    presetResource: Levels/L1_DreamDust
+    hydroponicResource: 
+    goalItemId: dream_dust
+    goalText: 做出 1 份梦尘
+    tint: {r: 0.572549, g: 0.431373, b: 0.745098, a: 1.0}
+    order: 10
+    locked: 0
+  - id: chem_caffeine
+    displayName: 第二章 · 咖啡因药片
+    subtitle: "化学入门指南 · 高温萃取，两条路线"
+    sceneName: HydroponicScene
+    presetResource: Levels/L2_Caffeine
+    hydroponicResource: 
+    goalItemId: caffeine_pill
+    goalText: 做出 1 片咖啡因药片
+    tint: {r: 0.870588, g: 0.839216, b: 0.768627, a: 1.0}
+    order: 20
+    locked: 0
+  - id: chem_fanta
+    displayName: 第三章 · 芬太片
+    subtitle: "化学入门指南 · 去稳定剂 → 控温转化 → 成型"
+    sceneName: HydroponicScene
+    presetResource: Levels/L3_Fanta
+    hydroponicResource: 
+    goalItemId: fanta_pill
+    goalText: 做出 1 片芬太片
+    tint: {r: 0.768627, g: 0.376471, b: 0.407843, a: 1.0}
+    order: 30
+    locked: 0
